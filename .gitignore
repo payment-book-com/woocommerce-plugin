@@ -1,0 +1,9 @@
+.DS_Store
+.idea
+.vscode
+vendor/
+.pest/
+test-result/
+docker-compose.yml
+Makefile
+docker/
