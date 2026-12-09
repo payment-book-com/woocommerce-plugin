@@ -1,9 +1,11 @@
-## PAYMENT BOOK - WooCommerce Plugin
+# PAYMENT BOOK - WooCommerce Plugin
 
-### Overview
+## Overview
+
 PAYMENT BOOK is a robust payment gateway plugin for WooCommerce designed to handle diverse card payment requirements. It offers a flexible architecture where merchants can specify multiple services with separate configurations for each client, ensuring a customized payment experience.
 
 ### Key Features
+
 - **Universal Card Acceptance**: Ready to accept all major credit and debit cards securely.
 - **Multi-Service Logic**: Configure unique parameters and separate services for different client segments within a single backoffice.
 - **Seamless Integration**: Fully integrated into the native WooCommerce checkout flow.
@@ -11,6 +13,7 @@ PAYMENT BOOK is a robust payment gateway plugin for WooCommerce designed to hand
 - **Automatic Status Updates**: Supports secure webhooks to automatically update order status upon payment completion.
 
 ### Requirements
+
 - PHP 7.3 or higher.
 - WooCommerce 3.0 or higher.
 - **Composer** (if installing from source).
@@ -18,22 +21,29 @@ PAYMENT BOOK is a robust payment gateway plugin for WooCommerce designed to hand
 ### Installation
 
 #### From Source (GitHub / Code)
+
 1. Clone or download the repository to `wp-content/plugins/woocommerce-plugin`.
 2. Navigate to the plugin directory in your terminal:
+
    ```bash
    cd wp-content/plugins/woocommerce-plugin
    ```
+
 3. Install dependencies:
+
    ```bash
    composer install --no-dev
    ```
+
 4. Activate the plugin via WordPress Admin > Plugins.
 
 #### From Zip
+
 1. Ensure the `vendor` directory is included in the zip file (run `composer install` before zipping).
 2. Upload via WordPress Admin > Plugins > Add New > Upload Plugin.
 
 ### Configuration
+
 1. Navigate to **WooCommerce > Settings > Payments**.
 2. Locate **PAYMENT BOOK** in the list and click **Finish set up** or **Manage**.
 3. Enter your **API Token Name**, **API Token**, and **Service ID** obtained from your PAYMENT BOOK account.
@@ -41,6 +51,7 @@ PAYMENT BOOK is a robust payment gateway plugin for WooCommerce designed to hand
 5. Save changes.
 
 ### Testing Flow
+
 1. **Setup**: Ensure the plugin is installed, activated, and configured with valid API credentials.
 2. **Product**: Create a test product or use an existing one in WooCommerce.
 3. **Checkout**: Add the product to the cart and proceed to checkout.
@@ -55,6 +66,7 @@ PAYMENT BOOK is a robust payment gateway plugin for WooCommerce designed to hand
    - Once the callback (webhook) is received from PAYMENT BOOK, the status should automatically update to **Processing** or **Completed**.
 
 ### FAQ
+
 **Q: Do I need to set up a scheduler (cron job) for status checks?**
 A: **No.** This plugin uses **Webhooks (Callbacks)** for real-time status updates, which is more efficient and faster than polling via schedulers, your orders will update automatically.
 
